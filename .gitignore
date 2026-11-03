@@ -225,47 +225,8 @@ cv-academic.blg
 **/_tmp_*
 Masud-Rahman-CV.pdf
  
-# Application packet generators (local-only; output folders are ignored below)
+# Application packet generators (local-only)
 tools/
 
-# Ignore application / grant folders (keep local-only)
-University-of-Guelph-SoCS-2649/
-University-of-Saskatchewan-NSERC-CPRA/
-University-of-Montreal-IVADO-Postdoc-2026/
-University-of-Montreal-IVADO-Postdoc-2027/
-University-of-Saskatchewan-NSERC-Alliance-Advantage/
-University-of-Michigan-UMSI-PPFP-2026/
-University-of-Florida-CISE-Jacksonville-2026/
-Cal-Poly-Pomona-CS-TT-2026/
-Haverford-College-CS-TT-2027/
-University-of-Alabama-CS-TT-2026/
-University-of-Washington-Bothell-CSS-TT-2027/
-Cal-Poly-SLO-CSSE-TT-2027/
-San-Jose-State-University-CMPE-TT-2027/
-Augustana-University-CSSE-TT-2027/
-University-of-Waterloo-CS-Teaching-Stream-2027/
-CEA-List-BINSEC-SECUBIC-Postdoc-2026/
-Lakehead-University-CS-TT-2026/
-University-of-Niagara-Falls-Canada-2026/
-Generic-Application-Docs/
-Cameco-Sr-AI-Developer-42513/
-CGI-Senior-Python-Developer-J0826-1815/
-University-of-Texas-El-Paso-CS-SE-TT-2027/
-University-of-Texas-El-Paso-CS-Systems-TT-2027/
-University-of-Texas-El-Paso-BiolSci-RAP-SE-2026/
-Laurentian-University-CS-TT-2027/
-Ohio-State-University-CSE-PLSE-Timashev-2027/
-University-of-Southern-Denmark-SE-Postdoc-2027/
-University-of-Winnipeg-ACS-Databases-2027/
-McGill-University-CS-Secure-Systems-TT-2027/
-University-of-Nebraska-Lincoln-SoC-SE-TT-2027/
-# leftover abbreviated names, in case a folder is recreated
-university-of-guelph/
-CGRS-CPRA-Application/
-IVADO-Postdoc-2026/
-IVADO-Postdoc-2027/
-NSERC-Alliance-Advantage/
-UMSI-PPFP-2026/
-UF-CISE-Jacksonville-2026/
-CPP-CS-TT-2026/
-Springer-ASE-AntiBug-Review-2026/
+# Job and grant applications (local only; Jekyll also skips _ folders)
+/_private/
