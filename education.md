@@ -8,7 +8,7 @@ title: "Education"
 ## Doctoral Studies
 
 ### Doctor of Philosophy, Computer Science/Software Engineering
-**University of Saskatchewan, Canada** | *January 2020 – December 2024*
+**University of Saskatchewan, Canada** | *January 2020 – January 2025*
 
 - **Thesis**: *Automated Backporting for Efficient Version Management in Software Repositories*
 - **Advisors**: Prof. Dr. Chanchal K. Roy and Prof. Dr. Kevin Schneider

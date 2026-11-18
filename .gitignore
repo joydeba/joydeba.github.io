@@ -230,3 +230,6 @@ tools/
 
 # Job and grant applications (local only; Jekyll also skips _ folders)
 /_private/
+
+# Faculty interview materials (local only)
+interview/
