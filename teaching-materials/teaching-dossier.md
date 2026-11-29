@@ -40,7 +40,7 @@ My portfolio spans university and polytechnic teaching, with lecture and laborat
 
 - CMPT 145: Principles of Computer Science
 - COOS 190 / 294 / 295: Server Administration; Cloud Infrastructure Administration; Systems Administration 2
-- COET 295: Emerging Technologies; CNET 184: Data Communications and Networking; CWEB 280: Internet Programming and Web Applications 2
+- COET 295: Emerging Technologies; CNET 184: Data Communications and Networking; CODS 100: Data Automation (Fall 2026); CWEB 280: Internet Programming and Web Applications 2 (Fall 2026)
 - Cloud Computing & Blockchain suite (CCMP 600–606), DEVP 600 (DevOps), PROJ 611, and related offerings
 - Khulna University: Structured Programming; Software Development Project; Advanced Programming Laboratory; Software Engineering and Information System
 
@@ -80,7 +80,8 @@ I am committed to sustained growth as an educator through reflective practice, c
 
 - Learners, Instruction & Fundamentals of Teaching (LIFT), Saskatchewan Polytechnic — 90 hours (completed May 2026), with an instructional ePortfolio.
 - New Instructor Orientation (NIO), Saskatchewan Polytechnic — 18 hours (January 2025).
-- Selected Faculty Participant, China Henan (ZJTIE) Transnational Education Project, Saskatchewan Polytechnic (2026): teaching and conducting labs in person in China, faculty meetings for collaboration, cultural exchange, and preparation for faculty travel abroad (institutional travel training and partnership coordination).
+- Selected Faculty Participant, Henan Technical Institute (HTI), China, with Saskatchewan Polytechnic (Spring 2026): in-person teaching and labs, faculty collaboration meetings, and cultural exchange.
+- Faculty Exchange, Henan Technical Institute (HTI), China (Fall 2026): a further academic exchange, with lectures and continued transnational partnership.
 - CETL / IQAC pedagogy trainings, Khulna University (2014–2016).
 - 14th Foundation Training for University Teachers (FTUT), Graduate Training Institute, Bangladesh Agricultural University — 150 hours (2014).
 

@@ -8,7 +8,8 @@ title: "Awards & Activities"
 ## Academic Excellence Awards (2008–2026)
 
 ### Recent Honors (2023–2026)
-- **🏆 Selected Faculty Participant, China Henan (ZJTIE) Project 2026** – Transnational Education & Partnerships, Saskatchewan Polytechnic (teaching and labs in person in China, faculty collaboration meetings, cultural exchange, and travel/partnership preparation)
+- **🏆 Selected Faculty Participant, Henan Technical Institute (HTI), China (Spring 2026)** – in-person teaching, labs, and faculty collaboration with Saskatchewan Polytechnic
+- **🏆 Faculty Exchange, Henan Technical Institute (HTI), China (Fall 2026)** – lectures and continued transnational partnership
 - **🏆 PhD Citizenship Award 2024** - University of Saskatchewan
 - **🏆 Education — Graduate Award, Friends Club of Saskatoon (2024)** — for remarkable contribution in research and innovation
 - **🏆 Carl McCrosky Innovation Scholarship for Graduate Studies 2023**

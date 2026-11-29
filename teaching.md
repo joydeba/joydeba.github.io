@@ -16,7 +16,8 @@ title: "Teaching"
 - **COOS-295**: Systems Administration 2 (Spring 2026)
 - **COET-295**: Emerging Technologies (Spring 2026)
 - **CNET-184**: Data Communications and Networking
-- **CWEB-280**: Internet Programming and Web Applications 2
+- **CODS-100**: Data Automation (Fall 2026)
+- **CWEB-280**: Internet Programming and Web Applications 2 (Fall 2026)
 - **CMPT-145**: Principles of Computer Science
 
 **Cloud Computing & Blockchain**
@@ -32,7 +33,7 @@ title: "Teaching"
 
 ## Curriculum Design
 
-Designed and/or rewrote course and **lab materials** for most Saskatchewan Polytechnic courses taught, including CST (COOS/COET/CNET/CWEB/CMPT) and Cloud Computing & Blockchain (CCMP/DEVP/PROJ) offerings.
+Designed and/or rewrote course and **lab materials** for most Saskatchewan Polytechnic courses taught, including CST (CODS/COOS/COET/CNET/CWEB/CMPT) and Cloud Computing & Blockchain (CCMP/DEVP/PROJ) offerings.
 
 
 ---
@@ -91,12 +92,14 @@ Typical TA duties: prepare materials and assessments; deliver tutorials and labs
 
 ## Professional Teaching Development
 
-### International Teaching – China Henan (ZJTIE) Project
-**Selected Faculty Participant** | *Transnational Education & Partnerships, Saskatchewan Polytechnic* | *2026*
-- Teaching and conducting labs in person in China
-- Faculty meetings for collaboration
-- Cultural exchange
-- Preparing for faculty travel abroad, including institutional travel training and partnership coordination
+### International Teaching – Henan Technical Institute (HTI), China
+
+**Spring 2026 — Selected Faculty Participant** | *Saskatchewan Polytechnic*
+- In-person teaching and labs for the Sino-International Academic Exchange Program in Computer Applied Technology
+- Faculty collaboration meetings and cultural exchange
+
+**Fall 2026 — Faculty Exchange** | *Saskatchewan Polytechnic*
+- A further academic exchange in Henan, with lectures and continued transnational partnership
 
 ### New Instructor Orientation (NIO) – Saskatchewan Polytechnic
 **Statement of Achievement** — **18 hours** (Jan 14–16, 2025)  

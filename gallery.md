@@ -102,7 +102,9 @@ Landscape and nature samples from Banff National Park. More photography notes ar
 
 ## Teaching with students (China / HTI)
 
-Sino-International Academic Exchange Program for Computer Applied Technology Diploma Education, May 2026.
+**Spring 2026.** Sino-International Academic Exchange Program for Computer Applied Technology Diploma Education: in-person teaching and labs with students.
+
+**Fall 2026.** A further faculty exchange at Henan Technical Institute, with lectures and continued partnership.
 
 <figure class="gallery-item">
   <img src="{{ '/assets/gallery/china-hti-exchange-class-group.jpg' | relative_url }}" alt="Group photo with students in a lecture hall during the Sino-International Academic Exchange Program">

@@ -9,9 +9,11 @@ title: "Experience"
 
 ### Instructor at School of Computing and Digital Innovation
 **Saskatchewan Polytechnic** (Regina Campus) | *2024–Present*
-- Teach **Computer Systems Technology** (incl. COOS-190/294/295, COET-295, CNET-184, CWEB-280, CMPT-145) and **Cloud Computing & Blockchain** (CCMP-600–606, DEVP-600, PROJ-611)
+- Teach **Computer Systems Technology** (incl. COOS-190/294/295, COET-295, CNET-184, CODS-100, CWEB-280, CMPT-145) and **Cloud Computing & Blockchain** (CCMP-600–606, DEVP-600, PROJ-611)
+- **Fall 2026:** CODS-100 Data Automation and CWEB-280 Internet Programming and Web Applications 2
 - Design/rewrite course and lab materials; mentor students
-- **Selected Faculty Participant**, China Henan (ZJTIE) Transnational Education Project (2026): teaching and conducting labs in person in China, faculty meetings for collaboration, cultural exchange, and preparation for faculty travel abroad (institutional travel training and partnership coordination)
+- **Spring 2026 — Selected Faculty Participant**, Henan Technical Institute (HTI), China: in-person teaching and labs, faculty collaboration meetings, and cultural exchange
+- **Fall 2026 — Faculty Exchange**, Henan Technical Institute (HTI), China: a further academic exchange, with lectures and continued partnership
 
 ### Living Skies Postdoctoral Fellow
 **Department of Computer Science, University of Saskatchewan** | *2024–Present*
