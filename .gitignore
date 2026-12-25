@@ -230,6 +230,8 @@ tools/
 
 # Job and grant applications (local only; Jekyll also skips _ folders)
 /_private/
+/applications/
+/Software Engineering and Security(SECUBIC BINSEC)
 
 # Faculty interview materials (local only)
 interview/
